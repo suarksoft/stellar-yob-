@@ -1,0 +1,8 @@
+[target.wasm32-unknown-unknown]
+rustflags = [
+  "-C", "link-arg=-zstack-size=131072",
+  "-C", "target-feature=-sign-ext",
+  "-C", "opt-level=z",
+  "-C", "lto=yes",
+  "-C", "panic=abort",
+]
